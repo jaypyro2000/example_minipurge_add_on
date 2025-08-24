@@ -1,0 +1,1 @@
+say @a Example mpshrink was run!

@@ -1,0 +1,1 @@
+say @a Example mpreset was run!
